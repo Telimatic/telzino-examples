@@ -1,0 +1,7 @@
+# The secret-scan settings. Once the branch rule requires a code owner's review, a change of one
+# of these files needs an approving review from the owner below (the Telimatic/ci decision record
+# on the secret-scan settings: only the baseline and a .gitleaks.toml can switch a finding off).
+/.github/CODEOWNERS @johnturric
+/.github/workflows/secret-scan.yml @johnturric
+/.gitleaks.toml @johnturric
+/.gitleaksignore @johnturric
